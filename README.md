@@ -20,4 +20,3 @@ A live map of your stack: services, databases and infrastructure, with GitHub, S
 - Moved an e-commerce backend from Django to Go and Kubernetes: 40% lower infrastructure costs, 50% lower latency
 - Built real-time WhatsApp messaging with Go and Pub/Sub: 17% higher conversion
 - Designed a microservices platform that connects IoT devices and facial recognition in real time
-- Hired and mentored engineers, and set the standards for code review, system design and documentation
