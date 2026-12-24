@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Flávio Ferreira · Senior Software Engineer · Reliable, scalable systems with Go, Python and GCP" width="100%">
 </picture>
 
-I design, modernize and scale software end to end, from backend and cloud to the frontend, on new products and ones already serving customers. Based in Brazil, fluent in English (C1), working remotely across time zones from Europe to California · [LinkedIn](https://linkedin.com/in/flavioferreiraz)
+I design, modernize and scale software end to end, from backend and cloud to the frontend, on new products and ones already serving customers. Based in Brazil, working remotely (UTC+1 to UTC−8) · [LinkedIn](https://linkedin.com/in/flavioferreiraz)
 
 ## Building now
 
