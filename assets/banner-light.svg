@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Flávio Ferreira · Senior Software Engineer · From zero to production with Go, Python and GCP">
+<title>Flávio Ferreira · Senior Software Engineer · From zero to production with Go, Python and GCP</title>
+<style>
+.wire{fill:none;stroke:#0e7490;stroke-opacity:.4;stroke-width:1.5}
+.flow{fill:none;stroke:#0e7490;stroke-width:3;stroke-linecap:round;stroke-dasharray:14 400;stroke-dashoffset:18;animation:flow 3.6s linear infinite}
+.b{animation-delay:1.8s}
+.door{animation:door 1.8s linear infinite}
+@keyframes flow{0%{stroke-dashoffset:18}85%,100%{stroke-dashoffset:-345}}
+@keyframes door{0%,52%,88%,100%{stroke:#d0d7de}58%,76%{stroke:#1a7f37}}
+@media (prefers-reduced-motion:reduce){.flow{display:none}.door{animation:none}}
+</style>
+<rect x=".5" y=".5" width="899" height="219" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="44" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="-.5" fill="#1f2328">Flávio Ferreira</text>
+<text x="45" y="128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#0e7490">Senior Software Engineer</text>
+<text x="45" y="158" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16" fill="#59636e">From zero to production with Go, Python and GCP</text>
+<g transform="translate(-20 0)">
+<path class="wire" d="M575 110H615"/>
+<path class="wire" d="M685 110H700V60H715"/>
+<path class="wire" d="M685 110H700V160H715"/>
+<path class="wire" d="M785 60H800V110H805"/>
+<path class="wire" d="M785 160H800V110H805"/>
+<path class="flow" d="M575 110H700V60H800V110H805"/>
+<path class="flow b" d="M575 110H700V160H800V110H805"/>
+<rect x="505" y="93" width="70" height="34" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="540" y="114" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#1f2328">booking</text>
+<rect x="615" y="93" width="70" height="34" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="650" y="114" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#1f2328">api</text>
+<rect x="715" y="43" width="70" height="34" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="750" y="64" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#1f2328">events</text>
+<rect x="715" y="143" width="70" height="34" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="750" y="164" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#1f2328">data</text>
+<rect class="door" x="805" y="93" width="70" height="34" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="840" y="114" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#1f2328">door</text>
+</g>
+</svg>

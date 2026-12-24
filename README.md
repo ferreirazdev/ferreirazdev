@@ -1,11 +1,22 @@
-# Hi, I'm Flávio 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Flávio Ferreira · Senior Software Engineer · From zero to production with Go, Python and GCP" width="100%">
+</picture>
 
-**Senior Software Engineer** taking products from zero to production with Go, Python and GCP.
+I build products from scratch and keep them running, from the first architecture decision to production. Based in Brazil (UTC−3), open to remote · [LinkedIn](https://linkedin.com/in/flavioferreiraz)
 
-- 🏢 **[iGoove](https://igoove.com)** · Founder Engineer. Built it from scratch: it connects short-stay bookings to building access control, now in 50+ condominiums across Brazil.
-- 🗺️ **[Nervum](https://app.nervum.site)** · Creator. A live map of your stack, with GitHub, Sentry, Jira and Google Cloud in one place.
-- ⚡ **Before that** · Moved an e-commerce backend from Django to Go: 40% lower infrastructure costs, 50% lower latency.
+## Building now
 
-`Go` `Python` `React` `PostgreSQL` `Redis` `GCP` `Kubernetes` `Docker`
+**[iGoove](https://sistema.igoove.com.br)** · Founder Engineer<br>
+Connects short-stay bookings to building access control, so the front desk knows who should be let in. I started it from zero, and it now runs in 50+ condominiums across Brazil.<br>
+`Go` `Python` `React` `Redis` `GCP`
 
-📍 Brazil (UTC−3), open to remote · [LinkedIn](https://linkedin.com/in/flavioferreiraz)
+**[Nervum](https://app.nervum.site)** · Creator<br>
+A live map of your stack: services, databases and infrastructure, with GitHub, Sentry, Jira and Google Cloud in one place.<br>
+`Python` `Django` `React` `TypeScript` `PostgreSQL`
+
+## Highlights
+
+- Moved an e-commerce backend from Django to Go: 40% lower infrastructure costs, 50% lower latency
+- Built real-time WhatsApp messaging with Go and Pub/Sub: 17% higher conversion
+- Integrated facial recognition and license plate readers with short-stay bookings
