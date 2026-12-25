@@ -8,7 +8,7 @@ I design, modernize and scale software end to end, from backend and cloud to the
 ## Building now
 
 **[iGoove](https://sistema.igoove.com.br)** · Founder Engineer<br>
-Connects short-stay bookings to building access control, so the front desk knows who should be let in. I started it from zero, and it now runs in 50+ condominiums across Brazil.<br>
+Connects short-stay bookings to building access control, so the front desk knows who should be let in. I started it from zero, and it now serves 15,000+ users across Brazil.<br>
 `Go` `Python` `React` `Redis` `GCP`
 
 **[Nervum](https://app.nervum.site)** · Creator<br>
